@@ -1,0 +1,2 @@
+# StandardWordGenerator
+Standard word generator
