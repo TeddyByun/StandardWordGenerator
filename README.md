@@ -1,2 +1,3 @@
-# StandardWordGenerator
-Standard word generator
+# MyApps
+MyApps
+
